@@ -1,8 +1,8 @@
 ## Following are the steps to build and run the application.
 
 ### Prerequisites:
-1.  Since, this is a Maven project, you will need apache-maven-3.5.0 or later to build the project. So you should first setup maven and added MAVEN_HOME in your System varibles.
-2. You will need configure Tomcat 8 or later & MySQL 5+.
+1.  Configure apache-maven-3.5.0 or later to build the project. Setup maven and added MAVEN_HOME in your System Path variables.
+2. Configure Tomcat 8 or later & MySQL 5+.
 3. Checkout the code from the git repo to a location on your system.
 4. Next, you need to execute **create-objects.sql** & **insert-seed-data.sql** scripts on MySQL db. You can find the scripts under directoryservice-master\src\main\resource\scripts\mysql\ folder.
 5. After this, a new database named **directory** and new table named **bird** should be created with seeded data.
