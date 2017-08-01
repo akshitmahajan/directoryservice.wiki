@@ -18,7 +18,7 @@
 2. Once deployed, start the service if not started already.
 
 ### Execution:
-1. Once the deployment is complete, you can hit this url in browser - **http://<host>:<port>/directoryservice/rest/birds**
+1. Once the deployment is complete, you can hit this url in browser - **http://localhost:8080/directoryservice/rest/birds**
 2. Replace the host & port in the url with your tomcat server's host/port.
 3. The url should result with the seeded birds (visible) birds registered in the directory.
 4. For all the supported CRUD operations, please refer to **API Specification** - https://github.com/ak1801/directoryservice/wiki/API-specification 
