@@ -1,4 +1,4 @@
-Welcome to the directoryservice wiki! This document represents API specification for directoryservice
+This document represents API specification for directoryservice.
 =================
 
 Add bird
