@@ -23,4 +23,9 @@
 3. The url should result with the seeded birds (visible) birds registered in the directory.
 4. For all the supported CRUD operations, please refer to **API Specification** - https://github.com/ak1801/directoryservice/wiki/API-specification 
 5. You can perform these CRUD operations using any REST Client e.g. Postman.
- 
+
+### Executing Test Suite:
+1. If you execute, **mvn clean install**, by default all the test cases will be executed.
+2. For running all the unit test cases, you can execute this command - **mvn test**
+3. For running a single test class, you can execute this command - **mvn -Dtest=ClassName test**
+4. For all more info on test check this link - http://maven.apache.org/surefire/maven-surefire-plugin/examples/single-test.html
