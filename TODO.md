@@ -5,6 +5,6 @@
 
 ### Security & User Management
 1. Secure the webservice using OAuth.
-2. Provide User Management - roles & permissions
+2. Provide User Management - roles & permissions.
 3. If required, provide basic auth using Spring Security.
 4. Implement CORS (Cross-Origin Resource Sharing) filter.
