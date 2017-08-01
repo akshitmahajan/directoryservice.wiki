@@ -1,10 +1,10 @@
 ### Multi DB Support
-#### Integrate this application with NoSql Db (MongoDb).
-#### Enhance the Test Suite for executing more test cases (negative test cases) and supporting Test Automation including creating database, table schema & inserting seed data.
-#### Write a build mechanism to build application and initiate test suite for specified db.
+1. Integrate this application with NoSql Db (MongoDb).
+2. Enhance the Test Suite for executing more test cases (negative test cases) and supporting Test Automation including creating database, table schema & inserting seed data.
+3. Write a build mechanism to build application and initiate test suite for specified db.
 
 ### Security & User Management
-#### Secure the webservice using OAuth.
-#### Provide User Management - roles & permissions
-#### If required, provide basic auth using Spring Security.
-#### Implement CORS filter
+1. Secure the webservice using OAuth.
+2. Provide User Management - roles & permissions
+3. If required, provide basic auth using Spring Security.
+4. Implement CORS filter
