@@ -5,3 +5,6 @@
 * mysql-5.1.31
 * jersey-1.9
 * apache-tomcat-8.5.12
+
+Links:
+Introduction to Maven - https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html
